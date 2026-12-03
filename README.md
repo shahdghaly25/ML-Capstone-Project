@@ -54,6 +54,6 @@ jupyter notebook notebooks/ML_Capstone_Project.ipynb
 ```
 
 ## Links
-- 📄 **Project Report:** 
+- 📄 **Project Report:** https://github.com/shahdghaly25/ML-Capstone-Project/blob/0ae08815964df797ec398bb101ca543cd41c9c93/ML_Capstone_Project_Report_Links%20(3).pdf
 - 🔗 **Google Colab Notebook:**https://colab.research.google.com/drive/1vG28GaOeq9sVKy3mPl1NA7jUGr_H9QbN?usp=sharing
 
